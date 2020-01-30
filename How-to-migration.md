@@ -21,7 +21,7 @@ PROPERTY_FACTORY_ADDRESS='<Deployed Property Factory Contract address>'
 ```bash
 npm-market$ > npm run build
 ```
-6. 
+6. Execute migrations
 ```bash
 npx truffle exec ./scripts/mvp.js --network <network>
 ```
