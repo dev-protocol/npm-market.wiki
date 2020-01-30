@@ -1,3 +1,7 @@
+_If this migration is the first time in the network, it requires to delete `scripts/.log` file._
+
+---
+
 1. Deploy [Dev Protocol](https://github.com/dev-protocol/protocol), then notes MarketFactory and PropertyFactory address
 ```bash
 protocol$ > npm run deploy <network>
